@@ -23,6 +23,8 @@ app.use("/api/auth", authRoutes);
 app.use("/api/auth", require("./routes/auth"));
 app.use("/api/users", require("./routes/users"));
 app.use("/api", require("./routes/suspects")); 
+app.use("/api", require("./routes/logs"));
+
 
 // Test route
 app.get("/", (req, res) => {
